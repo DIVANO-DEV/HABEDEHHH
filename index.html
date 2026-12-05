@@ -88,9 +88,9 @@
         <!-- CANVAS GAME -->
         <canvas id="gameCanvas" class="w-full h-full block bg-sky-300"></canvas>
 
-        <!-- FLOATING MOBILE TOUCH CONTROLS OVERLAY -->
-        <!-- Ubah bottom-4 menjadi bottom-[92px] -->
-<div id="mobileControlsOverlay" class="absolute bottom-[92px] left-4 right-4 z-30 flex justify-between items-end pointer-events-none touch-none-select">
+        <!-- FLOATING MOBILE TOUCH CONTROLS OVERLAY (Positioned cleanly above the 80px ground platform) -->
+        <div id="mobileControlsOverlay" class="absolute bottom-[92px] left-4 right-4 z-30 flex justify-between items-end pointer-events-none touch-none-select">
+            <div class="flex items-center space-x-2 pointer-events-auto">
                 <button id="btnBtnLeft" class="w-14 h-14 md:w-16 md:h-16 bg-black/50 active:bg-pink-600 text-white rounded-2xl border-2 border-white/40 flex items-center justify-center text-2xl shadow-xl backdrop-blur-sm active:scale-90 transition">
                     ◄
                 </button>
