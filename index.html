@@ -6,7 +6,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="mobile-web-app-capable" content="yes">
-    <title>birthday indriii Edition</title>
+    <title>birthday indrii</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Arcade/Pixel & Outfit -->
@@ -255,7 +255,7 @@
     </div>
 
     <!-- ELEMEN AUDIO LOKAL KAMU (Looping Enabled) -->
-    <audio id="hbdAudio" src="lagu.mp3" preload="auto" playsinline loop></audio>
+    <audio id="hbdAudio" src="lagu.mp3" preload="auto" loop></audio>
 
     <!-- JAVASCRIPT LOGIC -->
     <script>
@@ -1324,14 +1324,11 @@
         function startGame() {
             sfx.init();
 
-            // Unlock & Reset Audio Lagu HBD khusus browser HP / iPhone
+            // Reset Audio Lagu HBD jika game diulang
             const hbdMusic = document.getElementById('hbdAudio');
             if (hbdMusic) {
-                hbdMusic.load();
-                hbdMusic.play().then(() => {
-                    hbdMusic.pause();
-                    hbdMusic.currentTime = 0;
-                }).catch(() => {});
+                hbdMusic.pause();
+                hbdMusic.currentTime = 0;
             }
 
             score = 0;
@@ -1590,4 +1587,4 @@
         };
     </script>
 </body>
-</html>
+</html>    tambahin aja tuh
